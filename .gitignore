@@ -1,0 +1,23 @@
+# 构建产物
+target/
+dist/
+node_modules/
+
+# 本机私有配置与环境
+.env
+.env.*
+!.env.example
+application-local.yml
+application-dev.yml
+*.log
+
+# IDE / 系统
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# 临时产物
+_tmp*/
+*.tmp

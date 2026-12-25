@@ -1,0 +1,45 @@
+:root {
+  --flow-primary: #0E7C86;
+  --flow-primary-dark: #0A5D65;
+  --flow-accent: #C86A3B;
+  --flow-bg: #F5F4EF;
+  --flow-surface: #FFFFFF;
+  --flow-ink: #1C2A2E;
+  --flow-ink-2: #5D6C70;
+  --flow-ink-3: #8C9A9E;
+  --flow-line: #E3E6E2;
+  --flow-success: #1F8A5B;
+  --flow-danger: #C64949;
+  --flow-warn: #C88A3B;
+  --flow-radius: 8px;
+  --el-color-primary: #0E7C86;
+  --el-color-primary-light-3: #3E9BA3;
+  --el-color-primary-light-5: #72B5BB;
+  --el-color-primary-light-7: #A7CFD3;
+  --el-color-primary-light-9: #E6F2F3;
+  --el-color-primary-dark-2: #0A5D65;
+  --el-color-success: #1F8A5B;
+  --el-color-danger: #C64949;
+  --el-color-warning: #C88A3B;
+  --el-border-radius-base: 6px;
+}
+
+* { box-sizing: border-box; }
+html, body, #app { height: 100%; margin: 0; }
+body { font: 14px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; color: var(--flow-ink); background: var(--flow-bg); }
+a { color: var(--flow-primary); text-decoration: none; }
+.page-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+.page-head h2 { font-size: 18px; margin: 0; letter-spacing: .2px; }
+.page-head .sub { color: var(--flow-ink-2); font-size: 12px; margin-top: 2px; }
+.card { background: var(--flow-surface); border: 1px solid var(--flow-line); border-radius: var(--flow-radius); padding: 16px; }
+.toolbar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 14px; }
+.toolbar .spacer { flex: 1; }
+.pager { display: flex; justify-content: flex-end; margin-top: 14px; }
+.tag-status { display: inline-block; padding: 1px 8px; border-radius: 4px; font-size: 12px; font-weight: 600; }
+.st-RUNNING, .st-PENDING, .st-PUBLISHED, .st-SUCCESS, .st-PASS, .st-ACTIVE { background: #E6F2F3; color: #0E7C86; }
+.st-COMPLETED, .st-DONE, .st-RESOLVED { background: #E8F5EE; color: #1F8A5B; }
+.st-REJECTED, .st-FAILED, .st-FAIL, .st-ERROR, .st-DEAD { background: #FBECEC; color: #C64949; }
+.st-WITHDRAWN, .st-ARCHIVED, .st-CANCELLED, .st-EXPIRED, .st-DRAFT { background: #F3F1EC; color: #7B7870; }
+.st-BREACH, .st-RETRYING { background: #FDF3E7; color: #C86A3B; }
+.muted { color: var(--flow-ink-3); font-size: 12px; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; }
