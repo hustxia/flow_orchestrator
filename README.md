@@ -13,6 +13,10 @@
 
 ---
 
+> **English**: FlowOrchestrator — an open-source workflow and process orchestration platform built on Activiti 8 (BPMN 2.0), Spring Boot 3.2.7 and Vue 3.4. 38 business tables cover a visual process designer, form modeling, approval runtime, service integration, SLA governance and 8 business/engine reconciliation checks; immutable process versions keep in-flight instances stable when a workflow is redesigned.
+
+<!-- 搜索关键词：流程编排 工作流引擎 审批流 Activiti BPMN 2.0 流程设计器 表单建模 低代码 Spring Boot 3 Vue 3 Java 21 MySQL 开源 workflow engine approval system bpmn process orchestration java -->
+
 ## 为什么值得 Star
 
 传统审批系统常见三类问题：**流程改版导致在途实例错乱**、**业务表与引擎表各记各的账**、**加一个字段/审批人就要改表结构**。织流用四个工程约束逐一化解：
@@ -170,14 +174,18 @@ ROUTES: 30 CONSOLE_ERRORS: 0
 - 前端设计器当前为 SVG 交互原型，计划接入真实 `bpmn-js` 拖拽建模。
 - 演示环境未接入组织主数据，生产环境应由 `UserGroupManager` 精确解析候选组。
 
-## 关联项目
+<!-- TRAFFIC-BOOST:START -->
 
-- [智企云 ERP · 57 表核心业务闭环 + 低重复率 HR 模型](https://github.com/hustxia/erp_system)
-- [栖云酒店 · Spring Boot 3 + Vue 3 酒店管理系统](https://github.com/hustxia/hotel)
-- [《少亏就是赚》· 普通人的高性价比人生止损手册](https://github.com/hustxia/life-stop-loss-handbook)
-- [码匠代码生成器 · Spring Boot + Vue 全栈代码生成平台](https://github.com/hustxia/CodeGen)
+## 相关项目与全仓导航
 
-## 关键词
+| 分组 | 仓库 |
+|---|---|
+| 代码生成与 AI 工程 | [majiang-codegen](https://github.com/hustxia/majiang-codegen) · [majiang-codegen-mcp](https://github.com/hustxia/majiang-codegen-mcp) · [codegen-from-scratch](https://github.com/hustxia/codegen-from-scratch) · [agent_skill_hub](https://github.com/hustxia/agent_skill_hub) · [agent_fleet_console](https://github.com/hustxia/agent_fleet_console) |
+| 企业业务系统 | [erp_system](https://github.com/hustxia/erp_system) · [supplier_procurement](https://github.com/hustxia/supplier_procurement) · [wms_warehouse-cloud](https://github.com/hustxia/wms_warehouse-cloud) · [property_management](https://github.com/hustxia/property_management) · [village_affairs](https://github.com/hustxia/village_affairs) · [hotel](https://github.com/hustxia/hotel) · [flow_orchestrator](https://github.com/hustxia/flow_orchestrator) · [Joy-Collection-Mall](https://github.com/hustxia/Joy-Collection-Mall) |
+| 开源中文书 | [Java-backend](https://github.com/hustxia/Java-backend) · [Anti-fraud-Guide](https://github.com/hustxia/Anti-fraud-Guide) · [love-studies](https://github.com/hustxia/love-studies) · [life-stop-loss-handbook](https://github.com/hustxia/life-stop-loss-handbook) |
+
+> 全部开源项目导航见作者主页：<https://github.com/hustxia> · 参与贡献见 [CONTRIBUTING](.github/CONTRIBUTING.md)
+<!-- TRAFFIC-BOOST:END -->## 关键词
 
 `#Activiti` `#BPMN2` `#流程编排` `#工作流引擎` `#审批流` `#Spring Boot 3` `#Vue 3` `#Java 21` `#MyBatis-Plus` `#MySQL` `#低代码` `#流程设计器` `#workflow-engine` `#bpmn-js` `#approval-system`
 
